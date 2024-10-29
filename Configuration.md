@@ -83,4 +83,4 @@ See the [links](#links) section for more info.
 The last section of the `params.yaml` file defines some stuff for OpenGraph/Twitter cards. If you share a link to your site the `thumbnail.jepg` will be used along with the `title` and `desscription`.
 
 ### Links
-The `links` section of the configuration file defines which links to add under the main image on the homepage. The key name of a link must match a [supported icon](./SupportedIcons). The value is the link assosiated with the icon.
+The `links` section of the configuration file defines which links to add under the main image on the homepage. The key name of a link must match a [supported icon](./Supported\ Icons). The value is the link assosiated with the icon.
