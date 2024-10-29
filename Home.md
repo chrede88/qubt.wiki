@@ -33,3 +33,9 @@ The best practice is to update to released and tested versions. To update to a s
   hugo mod get github.com/chrede88/qubt@vX.Y.Z
 ```
 Replace X,Y & Z with the corresponding version numbers. You can find the releases [here](https://github.com/Chrede88/qubt/releases). Please check if any breaking changes are listed under the release you want to update to, before proceeding.
+
+---
+
+## Deploy to Github Pages
+
+You can easily deploy your site to Github Pages. This is a great way to deploy a small static site and the best: It's Free :+1:. More info can be found [here](./Deploy)
