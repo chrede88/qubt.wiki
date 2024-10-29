@@ -1,4 +1,3 @@
-# Configuration
 All configuration is done in the four configuration files under `config/_default/`. The URL and site title can be set in `hugo.yaml`. The navbar settings are set in `menus.yaml`. All other parameters are set in `params.yaml`.
 
 ## hugo.yaml

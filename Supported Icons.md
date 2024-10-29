@@ -1,4 +1,3 @@
-# Supported Icons
 These are the supported icons:
 
 | **Supported Icons** | **Supported Icons** | **Supported Icons** | **Supported Icons** |
@@ -17,4 +16,7 @@ These are the supported icons:
 | untappd | website | whatsapp | windows |
 | x-twitter | youtube |
 
-Please open a [discussion](https://github.com/chrede88/qubt/discussions), or create a PR, if you want more icons added.
+Please open a [discussion](https://github.com/chrede88/qubt/discussions) if you want more icons added.
+
+## Custom Icons
+You can provide your own icons by placing a `.svg` image in `./assets/icons/` in your own repo (creating folders when necessary). The image should be as circular as possible for the best result. Don't use spaces in the filename! Find all current icons [here](https://github.com/chrede88/qubt/tree/main/assets/icons).
