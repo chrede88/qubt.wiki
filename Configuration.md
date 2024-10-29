@@ -41,7 +41,7 @@ main:
 
 Every item in the list defines a new menu item. The `url` should be relative to the main url, i.e. the blog can be published at `https://example.com/blog/`. The `weight` parameter defines the order of the menu items, ordered from smaller to larger.
 
-The urls are closely linked to the folder and file names in the `content` folder. The `/about/` relative url will point hugo to a file called `about.md` in the `content` foler. If you change the url, you must also change the file name in order to keep everything working. The same goes for the `blog`. Because this is a collection of files the link point to the folder. The folder name must be the same as the relative url, i.e. changing the url to `/post/` requires changing the folder name to `post` as well.
+The urls are closely linked to the folder and file names in the `content` folder. The `/about/` relative url will point hugo to a file called `about.md` in the `content` folder. If you change the url, you must also change the file name in order to keep everything working. The same goes for the `blog`. Because this is a collection of files the link points to the folder. The folder name must be the same as the relative url, i.e. changing the url to `/post/` requires changing the folder name to `post` as well.
 
 ## params.yaml
 This file holds all the configuration for the homepage. The `author` section defines the stuff related to the round image, text and emoji at the center of the homepage layout. Only the `name` and `image` are non-optional, commenting or removing the other keys will remove the greeting text and the emoji. A new image can be used by placing a file in the `assets` folder.

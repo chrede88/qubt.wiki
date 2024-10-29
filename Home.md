@@ -12,11 +12,17 @@ Although you can edit your site directly on Github, it's recommended to clone yo
 
 Once you've both Go and Hugo installed head over to the [template](https://github.com/chrede88/qubtTemplate?tab=readme-ov-file#installation) which is the easiest way to start using the qubt theme.
 
+---
+
 ## Site Configuration
 Follow the link to the [configuration](./Configuration) section.
 
+---
+
 ## Content Configuration
 Information about specific configuration pertaining to blog posts and the about section can be found [here](./Content).
+
+---
 
 ## Update
 The theme version used to build the site is defined in `go.mod` file.
