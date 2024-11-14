@@ -24,6 +24,11 @@ Information about specific configuration pertaining to blog posts and the about 
 
 ---
 
+## Customization
+Information about customizing the theme can be found [here](./Contomization).
+
+---
+
 ## Update
 The theme version used to build the site is defined in `go.mod` file.
 
