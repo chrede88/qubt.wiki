@@ -3,16 +3,17 @@ These are the supported icons:
 | **Supported Icons** | **Supported Icons** | **Supported Icons** | **Supported Icons** |
 | --- | --- | --- | --- |
 | amazon | apple | bandcamp | bitbucket |
-| bluesky | certifications | check-mark | codepen |
-|  dev | discord | dribbble | email |
-| etsy | facebook | flickr | foursquare |
-| github | gitlab | google | instagram |
-| keybase | kickstarter | link | linkedin |
-| mastodon | medium | orcid | patreon |
-| paypal | pgp-key | pinterest | reddit |
-| signal | skype | slack | snapchat |
-| soundcloud | spotify | ssh-key | stack-exchange |
-| stack-overflow | strava | telegram | tiktok |
+| bluesky | certifications | check-mark | codeberg |
+| codepen | dev | discord | dribbble |
+| email | etsy | facebook | flickr |
+| foursquare | github | gitlab | google |
+| instagram | keybase | kickstarter | link |
+| linkedin | mastodon | medium | newsletter |
+| orcid | patreon | paypal | pgp-key |
+| pinterest | pixelfed | reddit | signal |
+| skype | slack | snapchat | soundcloud |
+| spotify | ssh-key | stack-exchange | stack-overflow |
+| strava | substack | telegram | tiktok |
 | tumblr | twitch | untappd | website |
 | whatsapp | windows | x-twitter | youtube |
 
